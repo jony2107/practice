@@ -1,0 +1,14 @@
+:root {
+    --primary-color: #FF00FF;
+    --font-primary-color: #FFFFFF;
+    --bg-color: #778899;
+}
+
+/*  globally kicu korle * diye suru korte hoy */
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Antonio", sans-serif;
+    font-weight: 400;
+}

@@ -1,0 +1,13 @@
+.head-container {
+    height: 100vh;
+    background-color: black;
+}
+
+.nav {
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    color: white;
+}
